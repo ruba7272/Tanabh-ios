@@ -1,15 +1,27 @@
-# Tanabh (تنبه) — iOS prototype
+# Tanabah | تنبّه
 
-An Arabic-language food-label scanning prototype developed as a team learning project. It explores camera-based text recognition to help users review ingredients for selected allergens.
+An iOS educational prototype for reviewing food labels for selected allergens, developed as a team project during the Apple Foundation Program.
 
 ## Features
-- Allergy selection and camera-based scanning
-- Apple Vision text recognition configured for Arabic and English
-- Keyword-based ingredient checks, scan history and favorites
-- SwiftUI interface and AVFoundation camera controls
+- Select an allergy and capture or import a product-label image.
+- Recognize label text and check for allergen keywords.
+- Display analysis results and save products for later review.
+- Arabic user interface.
 
-## Status
-Educational prototype. Source files are being organized from the supplied Tanabah10 version. Not yet built or tested in Xcode. OCR and keyword matching may miss allergens; never rely on this app to determine whether food is safe. Always verify labels independently.
+## Technologies
+Swift · SwiftUI · Vision · AVFoundation
 
-## Credits
-Team project; individual contributions and permission to publish should be confirmed before public release.
+## Getting started
+1. Clone this repository on a Mac with Xcode.
+2. Open `Tanabah10.xcodeproj`.
+3. Select an iOS device or simulator and configure signing if required.
+4. Build and run. Use a physical device to test camera capture.
+
+## Project status
+The original prototype was tested on iOS according to the project contributor. This repository snapshot has not been independently built or tested; asset completeness is not yet verified.
+
+## Team credits
+Collaborative Apple Foundation Program project. Public distribution is subject to team permission.
+
+## Safety notice
+Educational prototype only. OCR and keyword matching can miss allergens. A result indicating no match does not establish that a product is safe. Always independently verify ingredients and allergen warnings.
