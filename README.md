@@ -25,3 +25,11 @@ Collaborative Apple Foundation Program project. Public distribution is subject t
 
 ## Safety notice
 Educational prototype only. OCR and keyword matching can miss allergens. A result indicating no match does not establish that a product is safe. Always independently verify ingredients and allergen warnings.
+
+## App preview
+
+<img src="tanabah.jpg" alt="Tanabah project visual" width="240">
+
+<img src="tanabah2.jpg" alt="Tanabah project visual" width="240">
+
+<img src="tanabah3.jpg" alt="Tanabah project visual" width="240">
